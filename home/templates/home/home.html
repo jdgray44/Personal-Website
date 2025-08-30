@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>John Gray - Personal Website</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'home/css/home.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <section class = "hero">
+        <!--background image-->
+        <img id = "bg" src = "{% static 'home/images/woffpic.jpg' %}">
+        <div class = "hero-content">
+            <img id = "pp" src = "{% static 'home/images/mepic.jpg' %}">
+            <h1 id="name">John Gray</h1>
+        </div>
+    </section>
+    <section class = "bio">
+        <div class = "bio-left">
+            <ul class="bio-facts">
+                <li><strong>Age:</strong> 21</li>
+                <li><strong>School:</strong> Wofford College</li>
+                <li><strong>Major:</strong> Computer Science</li>
+                <li><strong>Hometown:</strong> Wilmington, DE</li>
+            </ul>
+            <div class="bio-links">
+                <a href="https://www.linkedin.com/in/john-gray-321744253/" target="_blank">
+                    <img src="{% static 'home/icons/linkedin.svg' %}" alt="LinkedIn">
+                </a>
+                <a href="https://github.com/jdgray44" target="_blank">
+                    <img src="{% static 'home/icons/github.svg' %}" alt="GitHub">
+                </a>
+                <a href="{% static 'home/files/resume.pdf' %}" download class="resume-btn">
+                    Download Resume
+                </a>
+            </div>
+        </div>
+        <div class = "bio-right">
+                <p>
+                    I am a Senior at Wofford College, set to graduate in the Spring of 2026. 
+                    I am majoring in Computer Science and minoring in Mathematics. I will be a fourth year pitcher on the baseball
+                    team, and have played in  the Ripken League, Appalachian League, 
+                    and Valley League in my last 3 summers.
+                </p>
+                <p>
+                    I am passionate about software development and building interactive web applications. I am comfortable coding in Python,
+                    C++ and R. For Web Applications I have used HTML, CSS, Javascript, React JS, Django, and Flask.
+                </p>
+                <p>
+                    When I am not in the classroom or on the baseball field, I am interested in music, fitness,
+                    cooking, skateboarding, and exploring new technologies.
+                </p>
+        </div>
+    </section>
+</body>
+</html>
